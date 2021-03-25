@@ -4,7 +4,7 @@
 ### help
 Sends an embed containing a list of commands, either by dm or in the channel itself.
 
-### echo
+### echo <words>
 Anything after the command will be sent, and the original message deleted.
 
 ### delete
@@ -19,7 +19,7 @@ Sends member count.
 ### userinfo
 Primarily used for debugging, this command will send you your username and tag.
 
-### slowmode
+### slowmode <seconds>
 Changes the channel slowmode, must have MANAGE_CHANNELS permission.
 
 ### yesorno
@@ -28,7 +28,7 @@ Sends random: yes or no
 ### rules
 Greets you with an embed containing server rules. More up to date rules can be found in the rules channel in discord.
 
-### report
+### report <info>
 To send a message to the staff team if you see a problem. Used for reporting issues and/or people. Anything after the command will be sent to staff.
 
 ### guildicon
@@ -37,8 +37,14 @@ Sends you the current icon of the guild.
 ### ping
 Gets the API latency, can also be used to check if the bot is online.
 
-### suggest
+### suggest <suggestion>
 Sends a suggestion to the suggestions channel, anything after the command will be sent.
 
-### play
+### play <youtube link>
 Will join your voice chat and begin playing a song. Please provide a youtube link after the command or the bot will rickroll you.
+
+### join
+Makes the bot join your voice chat.
+
+### leave
+Makes the bot leave your voice chat.
