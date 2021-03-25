@@ -4,7 +4,7 @@
 ### help
 Sends an embed containing a list of commands, either by dm or in the channel itself.
 
-### echo <words>
+### echo \<words>
 Anything after the command will be sent, and the original message deleted.
 
 ### delete
