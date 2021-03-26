@@ -48,3 +48,6 @@ Makes the bot join your voice chat.
 
 ### leave
 Makes the bot leave your voice chat.
+
+### leaveguild
+Makes the bot leave the guild, requires MANAGE_WEBHOOKS permission.
