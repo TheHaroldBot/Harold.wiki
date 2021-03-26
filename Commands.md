@@ -51,3 +51,6 @@ Makes the bot leave your voice chat.
 
 ### leaveguild
 Makes the bot leave the guild, requires MANAGE_WEBHOOKS permission.
+
+### ip
+Sends an embed containing the ip and port to join the server.
