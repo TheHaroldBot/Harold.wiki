@@ -1,3 +1,3 @@
 Welcome to the KineticSMPBot wiki!
 
-Wow! Such empty!
+Run the help command in discord to get the commands.
