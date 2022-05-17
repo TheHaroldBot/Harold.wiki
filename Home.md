@@ -1,4 +1,4 @@
-Welcome to the KineticSMPBot wiki!
+Welcome to the Harold bot wiki!
 
 Run the `help` command in discord to get the commands.
 
